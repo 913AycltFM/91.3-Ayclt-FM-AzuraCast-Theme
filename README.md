@@ -14,7 +14,7 @@ A broadcast-inspired theme for the **AzuraCast** public listener pages and inter
 | [main.css](main.css) | Shared colors, components, forms, tables, and responsive base styling |
 | [public.css](public.css) | Public listener pages; imports the shared stylesheet |
 | [admin.css](admin.css) | Internal/admin pages; imports the shared stylesheet |
-| [public.js](public.js) | Optional browser-tab title branding for public pages |
+| [public.js](public.js) | Optional browser-tab title branding for public pages |\n| [admin.js](admin.js) | Optional browser-tab title branding for internal/admin pages |
 
 ## Install in AzuraCast
 
@@ -51,7 +51,20 @@ document.head.appendChild(script);
 
 Skip this step if you do not want custom browser-tab branding.
 
-### 4. Save and verify
+### 4. Optional Internal Pages JavaScript
+
+The admin script brands the browser tab as **91.3 Ayclt FM Admin** while retaining the current AzuraCast page title. It does not change navigation, station settings, scheduling, playback, or API requests.
+
+Paste this into **Custom JS for Internal Pages**:
+
+```javascript
+const script = document.createElement("script");
+script.src = "https://cdn.jsdelivr.net/gh/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme@main/admin.js";
+script.defer = true;
+document.head.appendChild(script);
+```
+
+### 5. Save and verify
 
 1. Save the Custom Branding settings.
 2. Open the Main, HD2, HD3, and HD4 public pages.
@@ -63,7 +76,7 @@ Skip this step if you do not want custom browser-tab branding.
 - [Shared stylesheet](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css)
 - [Public stylesheet](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.css)
 - [Internal/admin stylesheet](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/admin.css)
-- [Public JavaScript](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.js)
+- [Public JavaScript](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.js)\n- [Internal/admin JavaScript](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/admin.js)
 
 ## Compatibility and safety notes
 
