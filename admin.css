@@ -248,3 +248,187 @@ img {max-width:100%;}
   [data-bs-theme] .fc .fc-toolbar-title {font-size:1rem;}
   [data-bs-theme] .fc .fc-button {padding:.3rem .45rem;font-size:.8rem;}
 }
+
+
+/* LibreTime master-panel / administration translation for AzuraCast 0.24.3.
+   Mirrors LibreTime's compact dark broadcast-console surfaces and orange
+   active-state language while retaining AzuraCast's native Vue navigation. */
+:root {
+  --ayclt-console-bg:#202020;
+  --ayclt-console-panel:#292929;
+  --ayclt-console-raised:#333333;
+  --ayclt-console-line:#494949;
+  --ayclt-console-text:#efefef;
+  --ayclt-console-muted:#acacac;
+  --ayclt-console-orange:#ff611f;
+}
+[data-bs-theme] body:not(.page-minimal) {
+  background:#202020!important;
+  color:var(--ayclt-console-text)!important;
+}
+[data-bs-theme] header.navbar {
+  background:#292929!important;
+  background-image:none!important;
+  border-bottom:1px solid #494949!important;
+  box-shadow:0 2px 8px rgba(0,0,0,.35)!important;
+}
+[data-bs-theme] #sidebar.navdrawer {
+  background:#292929!important;
+  border-right:1px solid #494949!important;
+  box-shadow:2px 0 8px rgba(0,0,0,.18);
+}
+[data-bs-theme] #sidebar .navdrawer-header {
+  min-height:54px;
+  padding:12px 16px;
+  background:#242424!important;
+  border-bottom:1px solid #494949!important;
+}
+[data-bs-theme] #sidebar .navdrawer-header .navbar-brand {
+  color:#f1f1f1!important;
+  font-size:1rem;
+  font-weight:700;
+  letter-spacing:.02em;
+}
+[data-bs-theme] #sidebar .navdrawer-nav {
+  padding:7px 8px;
+}
+[data-bs-theme] #sidebar .navdrawer-nav .nav-link {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-height:39px;
+  margin:2px 0;
+  padding:8px 11px!important;
+  border:1px solid transparent!important;
+  border-radius:3px!important;
+  color:#c7c7c7!important;
+  font-size:.88rem;
+  font-weight:500;
+  transition:background .14s ease,color .14s ease,border-color .14s ease;
+}
+[data-bs-theme] #sidebar .navdrawer-nav .nav-link:hover {
+  color:#fff!important;
+  background:#3a3a3a!important;
+  border-color:#494949!important;
+}
+[data-bs-theme] #sidebar .navdrawer-nav .nav-link.active {
+  color:#fff!important;
+  background:#3b302b!important;
+  border:1px solid rgba(255,97,31,.35)!important;
+  border-left:3px solid var(--ayclt-console-orange)!important;
+  padding-left:9px!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.035);
+}
+[data-bs-theme] #sidebar .navdrawer-nav-icon {
+  color:#a9a9a9;
+  flex:0 0 auto;
+}
+[data-bs-theme] #sidebar .nav-link.active .navdrawer-nav-icon {
+  color:var(--ayclt-console-orange)!important;
+}
+[data-bs-theme] #sidebar .collapse .navdrawer-nav {
+  margin:2px 0 5px 8px;
+  padding:3px 0 3px 7px;
+  border-left:1px solid #494949;
+}
+[data-bs-theme] #page-wrapper.has-sidebar,
+[data-bs-theme] #page-wrapper #main {
+  background:#202020!important;
+}
+[data-bs-theme] #page-wrapper #content {
+  max-width:1600px;
+  padding-top:18px;
+  padding-bottom:28px;
+}
+[data-bs-theme] #page-wrapper .card,
+[data-bs-theme] #page-wrapper .modal-content,
+[data-bs-theme] #page-wrapper .accordion-item {
+  background:#292929!important;
+  border:1px solid #494949!important;
+  border-radius:4px!important;
+  box-shadow:0 2px 7px rgba(0,0,0,.2)!important;
+}
+[data-bs-theme] #page-wrapper .card-header,
+[data-bs-theme] #page-wrapper .card-footer {
+  background:#303030!important;
+  border-color:#494949!important;
+}
+[data-bs-theme] #page-wrapper .card-header {
+  min-height:42px;
+}
+[data-bs-theme] #page-wrapper .card-title,
+[data-bs-theme] #page-wrapper h1,
+[data-bs-theme] #page-wrapper h2,
+[data-bs-theme] #page-wrapper h3,
+[data-bs-theme] #page-wrapper h4 {
+  color:#f1f1f1!important;
+}
+[data-bs-theme] #page-wrapper .table {
+  --bs-table-bg:transparent;
+  --bs-table-color:#dedede;
+  --bs-table-border-color:#494949;
+  --bs-table-striped-bg:rgba(255,255,255,.025);
+  --bs-table-hover-bg:rgba(255,97,31,.055);
+}
+[data-bs-theme] #page-wrapper .table thead th {
+  background:#333!important;
+  color:#bdbdbd!important;
+  border-bottom:1px solid #5a5a5a!important;
+  font-size:.76rem;
+  font-weight:700;
+  letter-spacing:.045em;
+  text-transform:uppercase;
+}
+[data-bs-theme] #page-wrapper .btn-primary,
+[data-bs-theme] #page-wrapper .bg-primary,
+[data-bs-theme] #page-wrapper .progress-bar {
+  background-color:var(--ayclt-console-orange)!important;
+  border-color:var(--ayclt-console-orange)!important;
+  color:#171717!important;
+}
+[data-bs-theme] #page-wrapper .btn-outline-primary {
+  color:#ff8a55!important;
+  border-color:#ff611f!important;
+}
+[data-bs-theme] #page-wrapper .btn-outline-primary:hover {
+  color:#171717!important;
+  background:#ff611f!important;
+}
+[data-bs-theme] #page-wrapper .form-control,
+[data-bs-theme] #page-wrapper .form-select,
+[data-bs-theme] #page-wrapper input,
+[data-bs-theme] #page-wrapper select,
+[data-bs-theme] #page-wrapper textarea {
+  background:#202020!important;
+  color:#efefef!important;
+  border:1px solid #555!important;
+  border-radius:3px!important;
+}
+[data-bs-theme] #page-wrapper .form-control:focus,
+[data-bs-theme] #page-wrapper .form-select:focus {
+  border-color:#ff611f!important;
+  box-shadow:0 0 0 .15rem rgba(255,97,31,.18)!important;
+}
+[data-bs-theme] #footer {
+  background:#242424!important;
+  border-top:1px solid #494949!important;
+  color:#999!important;
+}
+@media(max-width:767.98px) {
+  [data-bs-theme] #sidebar.navdrawer {
+    background:#292929!important;
+  }
+  [data-bs-theme] #sidebar .navdrawer-header {
+    min-height:50px;
+  }
+  [data-bs-theme] #page-wrapper #content {
+    padding:12px 10px 22px;
+  }
+  [data-bs-theme] #page-wrapper .card {
+    margin-bottom:12px;
+  }
+  [data-bs-theme] #page-wrapper .table-responsive {
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+}
