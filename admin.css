@@ -716,3 +716,21 @@ img {max-width:100%;}
     line-height:1.25!important;
   }
 }
+
+
+/* Restore more prominent album artwork in the compact mobile dashboard. */
+@media(max-width:767.98px) {
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .album-art,
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) img {
+    flex:0 0 60px!important;
+    width:60px!important;
+    min-width:60px!important;
+    max-width:60px!important;
+    height:60px!important;
+    min-height:60px!important;
+    object-fit:cover!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .flex-fill {
+    min-width:140px!important;
+  }
+}
