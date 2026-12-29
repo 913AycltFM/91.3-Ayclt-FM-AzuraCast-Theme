@@ -1,60 +1,122 @@
 /* 91.3 Ayclt FM — shared AzuraCast theme
-   Broadcast red, charcoal, white, and muted gray styling.
+   La Marque, Texas | Broadcast red, charcoal, and white
 */
 :root {
+  color-scheme: dark;
   --ayclt-red: #e32636;
-  --ayclt-red-dark: #b7192b;
+  --ayclt-red-hover: #c91f30;
+  --ayclt-red-soft: rgba(227, 38, 54, .14);
   --ayclt-black: #101114;
-  --ayclt-panel: #191b20;
-  --ayclt-panel-2: #22252b;
-  --ayclt-white: #fff;
+  --ayclt-surface: #191b20;
+  --ayclt-surface-raised: #22252b;
+  --ayclt-surface-hover: #292d34;
+  --ayclt-white: #f7f7f8;
   --ayclt-muted: #a8abb3;
-  --ayclt-border: rgba(255,255,255,.10);
+  --ayclt-border: rgba(255, 255, 255, .11);
+  --ayclt-radius: 12px;
 }
 
 html, body {
-  background: var(--ayclt-black) !important;
-  color: var(--ayclt-white) !important;
+  background: var(--ayclt-black);
+  color: var(--ayclt-white);
 }
 
-a { color: #ff5968; }
+body {
+  min-height: 100%;
+  line-height: 1.5;
+}
+
+a {
+  color: #ff6674;
+  text-decoration-color: rgba(255, 102, 116, .45);
+  text-underline-offset: .18em;
+}
 a:hover, a:focus { color: #fff; }
 
-.card, .panel, .modal-content, .dropdown-menu, .list-group-item,
-.table, table {
-  background-color: var(--ayclt-panel) !important;
-  color: var(--ayclt-white) !important;
-  border-color: var(--ayclt-border) !important;
+.card, .modal-content, .dropdown-menu, .list-group-item,
+.accordion-item, .offcanvas, .popover, .toast {
+  background-color: var(--ayclt-surface);
+  color: var(--ayclt-white);
+  border-color: var(--ayclt-border);
 }
 
-.btn-primary, .button-primary, button[type="submit"] {
-  background: var(--ayclt-red) !important;
-  border-color: var(--ayclt-red) !important;
-  color: #fff !important;
-}
-.btn-primary:hover, .button-primary:hover {
-  background: var(--ayclt-red-dark) !important;
-  border-color: var(--ayclt-red-dark) !important;
+.card, .modal-content, .offcanvas {
+  border-radius: var(--ayclt-radius);
 }
 
-.progress-bar, .progress-bar-primary { background: var(--ayclt-red) !important; }
-.text-muted, .help-block, .form-text { color: var(--ayclt-muted) !important; }
-hr { border-color: var(--ayclt-border) !important; }
+.card-header, .card-footer, .modal-header, .modal-footer {
+  background: var(--ayclt-surface-raised);
+  border-color: var(--ayclt-border);
+}
 
-input, select, textarea, .form-control, .form-select {
-  background: #15171b !important;
-  color: #fff !important;
-  border-color: var(--ayclt-border) !important;
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--ayclt-white);
+  --bs-table-border-color: var(--ayclt-border);
+  --bs-table-striped-bg: rgba(255,255,255,.025);
+  --bs-table-hover-bg: var(--ayclt-surface-hover);
+}
+
+.btn-primary, .btn-danger {
+  background: var(--ayclt-red);
+  border-color: var(--ayclt-red);
+  color: #fff;
+}
+.btn-primary:hover, .btn-primary:focus,
+.btn-danger:hover, .btn-danger:focus {
+  background: var(--ayclt-red-hover);
+  border-color: var(--ayclt-red-hover);
+  color: #fff;
+}
+.btn-outline-primary {
+  color: #ff6674;
+  border-color: var(--ayclt-red);
+}
+.btn-outline-primary:hover {
+  background: var(--ayclt-red);
+  border-color: var(--ayclt-red);
+  color: #fff;
+}
+
+.badge.bg-primary, .bg-primary {
+  background-color: var(--ayclt-red) !important;
+}
+.progress, .progress-stacked {
+  background: var(--ayclt-surface-raised);
+}
+.progress-bar { background: var(--ayclt-red); }
+
+.text-muted, .form-text, .help-block { color: var(--ayclt-muted) !important; }
+hr { border-color: var(--ayclt-border); opacity: 1; }
+
+.form-control, .form-select, input, select, textarea {
+  background-color: #15171b;
+  color: var(--ayclt-white);
+  border-color: var(--ayclt-border);
+}
+.form-control:focus, .form-select:focus,
+input:focus, select:focus, textarea:focus {
+  background-color: #15171b;
+  color: var(--ayclt-white);
+  border-color: var(--ayclt-red);
+  box-shadow: 0 0 0 .2rem var(--ayclt-red-soft);
+}
+.form-control::placeholder, input::placeholder, textarea::placeholder {
+  color: #858993;
 }
 
 :focus-visible {
-  outline: 2px solid #ff5968 !important;
+  outline: 2px solid #ff6674;
   outline-offset: 2px;
 }
 
-img { max-width: 100%; height: auto; }
+img { max-width: 100%; }
 
 @media (max-width: 768px) {
-  .container, .container-fluid { padding-left: 12px; padding-right: 12px; }
-  .card, .panel { border-radius: 10px; }
+  .container, .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .card { border-radius: 10px; }
+  .table-responsive { -webkit-overflow-scrolling: touch; }
 }
