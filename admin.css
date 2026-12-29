@@ -202,3 +202,49 @@ img {max-width:100%;}
   [data-bs-theme] .btn-group {flex-wrap:wrap;}
   [data-bs-theme] .form-label,[data-bs-theme] label {font-size:.9rem;}
 }
+
+
+/* Broadcast-console layout refinement — navigation, schedules and management.
+   Presentation only; AzuraCast retains all routes, actions and data. */
+[data-bs-theme] header.navbar {position:relative;z-index:1030;}
+[data-bs-theme] .sidebar .nav-link,
+[data-bs-theme] .sidebar .nav-item>.nav-link {
+  min-height:38px;
+  display:flex;
+  align-items:center;
+  gap:.55rem;
+  padding:.55rem .8rem;
+  margin:2px 6px;
+}
+[data-bs-theme] .sidebar .nav-link i,
+[data-bs-theme] .sidebar .nav-link svg {flex:0 0 18px;}
+[data-bs-theme] main .card,
+[data-bs-theme] .content-wrapper .card {height:auto;min-width:0;}
+[data-bs-theme] .card-body {min-width:0;}
+[data-bs-theme] .card-header .btn,
+[data-bs-theme] .card-header .dropdown-toggle {margin-left:auto;}
+[data-bs-theme] .table td,[data-bs-theme] .table th {padding:.65rem .75rem;}
+[data-bs-theme] .fc {
+  --fc-border-color:rgba(190,202,216,.16);
+  --fc-page-bg-color:#171c23;
+  --fc-neutral-bg-color:#202731;
+  --fc-list-event-hover-bg-color:#29313b;
+  color:#e8edf3;
+}
+[data-bs-theme] .fc .fc-toolbar-title {font-size:1.15rem;font-weight:700;}
+[data-bs-theme] .fc .fc-button-primary {
+  background:#252d38;border-color:#394554;color:#f3f6fa;
+}
+[data-bs-theme] .fc .fc-button-primary:not(:disabled).fc-button-active,
+[data-bs-theme] .fc .fc-button-primary:not(:disabled):active {
+  background:#e32636;border-color:#e32636;
+}
+[data-bs-theme] .fc .fc-daygrid-day-number,
+[data-bs-theme] .fc .fc-col-header-cell-cushion {color:#cbd5e1;}
+[data-bs-theme] .fc .fc-event {border-color:#e32636;background:#a91f2c;}
+@media(max-width:768px) {
+  [data-bs-theme] .sidebar .nav-link {min-height:42px;}
+  [data-bs-theme] .fc .fc-toolbar {gap:.45rem;flex-wrap:wrap;}
+  [data-bs-theme] .fc .fc-toolbar-title {font-size:1rem;}
+  [data-bs-theme] .fc .fc-button {padding:.3rem .45rem;font-size:.8rem;}
+}
