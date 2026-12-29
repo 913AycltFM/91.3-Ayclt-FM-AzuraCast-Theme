@@ -1,12 +1,48 @@
-/* 91.3 Ayclt FM — AzuraCast admin theme
-   Apply only through a supported admin custom-CSS method for your AzuraCast version.
+/* 91.3 Ayclt FM — AzuraCast internal/admin pages
+   Use through AzuraCast's supported Internal Pages Custom CSS field.
 */
 @import url("https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css");
 
-.sidebar, .navbar, .topbar {
-  background-color: var(--ayclt-panel) !important;
+/* Navigation and dashboard chrome */
+.navbar, .sidebar, .topbar, .offcanvas {
+  background-color: var(--ayclt-surface) !important;
   border-color: var(--ayclt-border) !important;
 }
-.table th, table th {
-  background: var(--ayclt-panel-2) !important;
+
+.nav-link.active, .sidebar .active > .nav-link {
+  color: #fff !important;
+  background: var(--ayclt-red-soft) !important;
+  border-left: 3px solid var(--ayclt-red);
+}
+
+.dropdown-item { color: var(--ayclt-white); }
+.dropdown-item:hover, .dropdown-item:focus {
+  color: #fff;
+  background: var(--ayclt-surface-hover);
+}
+
+/* Dashboard panels, tables, and form controls */
+.card, .modal-content, .list-group-item {
+  border-color: var(--ayclt-border) !important;
+}
+.table thead th, .table th {
+  background: var(--ayclt-surface-raised);
+}
+.alert-primary {
+  color: #fff;
+  background: var(--ayclt-red-soft);
+  border-color: rgba(227, 38, 54, .35);
+}
+
+/* Status and action accents */
+.text-primary { color: #ff6674 !important; }
+.bg-primary { background-color: var(--ayclt-red) !important; }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #ff6674;
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .sidebar { max-width: 100%; }
+  .table-responsive { -webkit-overflow-scrolling: touch; }
 }
