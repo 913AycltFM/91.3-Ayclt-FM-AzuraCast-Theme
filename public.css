@@ -97,3 +97,63 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
  [data-bs-theme] .card-header,[data-bs-theme] .card-body {padding:.8rem;}
  .now-playing,.now-playing-card {padding:12px;}
 }
+
+
+/* LibreTime listener-page cues — clear on-air hierarchy and compact controls.
+   Keep background-image untouched so AzuraCast's configured image remains visible. */
+[data-bs-theme] body.page-minimal .public-page {
+  width:100%;
+  max-width:1180px;
+  margin-inline:auto;
+  padding:clamp(12px,2.5vw,28px);
+}
+[data-bs-theme] body.page-minimal .public-page .card {
+  overflow:hidden;
+  box-shadow:0 5px 22px rgba(0,0,0,.22);
+}
+[data-bs-theme] body.page-minimal .public-page .card-header {
+  min-height:44px;
+  display:flex;
+  align-items:center;
+  background:#202731!important;
+  border-bottom:1px solid rgba(190,202,216,.16)!important;
+}
+[data-bs-theme] body.page-minimal .public-page .card-title {
+  font-weight:700;
+  letter-spacing:.01em;
+}
+[data-bs-theme] body.page-minimal .public-page .btn {
+  min-height:36px;
+  font-weight:650;
+}
+[data-bs-theme] body.page-minimal .public-page audio {
+  display:block;
+  width:100%;
+  min-width:0;
+}
+[data-bs-theme] body.page-minimal .public-page img {
+  object-fit:contain;
+}
+[data-bs-theme] body.page-minimal .public-page .table-responsive {
+  max-width:100%;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+}
+.now-playing,.now-playing-card,.station-profile {
+  box-shadow:0 5px 22px rgba(0,0,0,.2);
+}
+@media(max-width:576px) {
+  [data-bs-theme] body.page-minimal .public-page {
+    padding:10px;
+  }
+  [data-bs-theme] body.page-minimal .public-page .card {
+    border-radius:6px!important;
+  }
+  [data-bs-theme] body.page-minimal .public-page .card-header,
+  [data-bs-theme] body.page-minimal .public-page .card-body {
+    padding:.75rem;
+  }
+  [data-bs-theme] body.page-minimal .public-page .btn {
+    max-width:100%;
+  }
+}
