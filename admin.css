@@ -1,47 +1,42 @@
-/* 91.3 Ayclt FM — AzuraCast internal/admin pages
-   Use through AzuraCast's supported Internal Pages Custom CSS field.
-*/
+/* 91.3 Ayclt FM — AzuraCast internal/admin pages */
 @import url("https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css");
 
-/* Navigation and dashboard chrome */
-.navbar, .sidebar, .topbar, .offcanvas {
-  background-color: var(--ayclt-surface) !important;
-  border-color: var(--ayclt-border) !important;
+/* Documented AzuraCast internal-page selectors */
+[data-bs-theme] header.navbar {
+  background-image: none !important;
+  background-color: #191b20 !important;
+  border-bottom: 2px solid #e32636 !important;
 }
-
-.nav-link.active, .sidebar .active > .nav-link {
+[data-bs-theme] .bg-primary-dark,
+[data-bs-theme] .bg-primary {
+  background-color: #e32636 !important;
+}
+[data-bs-theme] .card,
+[data-bs-theme] .modal-content,
+[data-bs-theme] .list-group-item {
+  border-color: rgba(255,255,255,.11) !important;
+}
+[data-bs-theme] .table thead th,
+[data-bs-theme] .table th {
+  background: #22252b;
+}
+[data-bs-theme] .nav-link.active,
+[data-bs-theme] .sidebar .active > .nav-link {
   color: #fff !important;
-  background: var(--ayclt-red-soft) !important;
-  border-left: 3px solid var(--ayclt-red);
+  background: rgba(227,38,54,.14) !important;
+  border-left: 3px solid #e32636;
 }
-
-.dropdown-item { color: var(--ayclt-white); }
-.dropdown-item:hover, .dropdown-item:focus {
+[data-bs-theme] .dropdown-item:hover,
+[data-bs-theme] .dropdown-item:focus {
   color: #fff;
-  background: var(--ayclt-surface-hover);
+  background: #292d34;
 }
-
-/* Dashboard panels, tables, and form controls */
-.card, .modal-content, .list-group-item {
-  border-color: var(--ayclt-border) !important;
-}
-.table thead th, .table th {
-  background: var(--ayclt-surface-raised);
-}
-.alert-primary {
-  color: #fff;
-  background: var(--ayclt-red-soft);
-  border-color: rgba(227, 38, 54, .35);
-}
-
-/* Status and action accents */
-.text-primary { color: #ff6674 !important; }
-.bg-primary { background-color: var(--ayclt-red) !important; }
-a:focus-visible, button:focus-visible {
+[data-bs-theme] .text-primary { color: #ff6674 !important; }
+[data-bs-theme] a:focus-visible,
+[data-bs-theme] button:focus-visible {
   outline: 2px solid #ff6674;
   outline-offset: 2px;
 }
-
 @media (max-width: 768px) {
   .sidebar { max-width: 100%; }
   .table-responsive { -webkit-overflow-scrolling: touch; }
