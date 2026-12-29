@@ -1,13 +1,38 @@
-/* 91.3 Ayclt FM — AzuraCast public listener-page theme */
+/* 91.3 Ayclt FM — AzuraCast public listener pages */
 @import url("https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css");
 
-.navbar, .header {
-  background-color: var(--ayclt-panel) !important;
+/* Public navigation and page chrome */
+.navbar, header, .header {
+  background: var(--ayclt-surface) !important;
   border-bottom: 2px solid var(--ayclt-red) !important;
 }
 
-.now-playing, .station-profile, .schedule-item, .song-list {
-  background-color: var(--ayclt-panel) !important;
-  color: var(--ayclt-white) !important;
-  border-color: var(--ayclt-border) !important;
+/* Station and now-playing content */
+.station-name, .station-title, .now-playing,
+.now-playing-card, .station-profile, .schedule-item,
+.song-list, .playlist, .public-page-card {
+  color: var(--ayclt-white);
+}
+
+.now-playing, .now-playing-card, .station-profile,
+.schedule-item, .song-list, .playlist {
+  background-color: var(--ayclt-surface);
+  border-color: var(--ayclt-border);
+  border-radius: var(--ayclt-radius);
+}
+
+/* Audio controls and player progress */
+audio { width: 100%; }
+input[type="range"] { accent-color: var(--ayclt-red); }
+.progress-bar { background-color: var(--ayclt-red) !important; }
+
+/* Keep artwork proportional and avoid layout overflow */
+.station-art, .album-art, .now-playing img {
+  object-fit: cover;
+  max-width: 100%;
+}
+
+@media (max-width: 576px) {
+  .navbar-brand { max-width: 75%; }
+  .now-playing, .now-playing-card { padding: 12px; }
 }
