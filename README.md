@@ -1,25 +1,24 @@
 # 91.3 Ayclt FM AzuraCast Theme
 
-A broadcast-inspired CSS theme for the **AzuraCast** public listener pages and administration interface.
+A broadcast-inspired theme for the **AzuraCast** public listener pages and internal administration interface.
 
 - **Station:** 91.3 Ayclt FM
-- **Tagline:** Dickinson's Texas #1 Hit Music Station
-- **Colors:** broadcast red (`#e32636`), charcoal, white, and muted gray
-
-> **Status:** The theme files are published in this repository, but the appearance on the live AzuraCast installation has not yet been verified. The admin stylesheet is experimental and may need selector adjustments for your installed AzuraCast version.
+- **Community:** La Marque, Texas
+- **Tagline:** La Marque TX #1 Hit Music Station
+- **Palette:** broadcast red, charcoal, white, and muted gray
 
 ## Repository files
 
 | File | Purpose |
 | --- | --- |
-| [main.css](main.css) | Shared colors and base styling |
-| [public.css](public.css) | Styles for public station/listener pages; imports the shared stylesheet |
-| [admin.css](admin.css) | Experimental styles for AzuraCast internal/admin pages; imports the shared stylesheet |
-| [public.js](public.js) | Optional public-page browser-tab title branding |
+| [main.css](main.css) | Shared colors, components, forms, tables, and responsive base styling |
+| [public.css](public.css) | Public listener pages; imports the shared stylesheet |
+| [admin.css](admin.css) | Internal/admin pages; imports the shared stylesheet |
+| [public.js](public.js) | Optional browser-tab title branding for public pages |
 
 ## Install in AzuraCast
 
-Open **Administration → Custom Branding** (usually available at `/admin/branding`).
+Open **Administration → Custom Branding** (commonly available at `/admin/branding`). AzuraCast provides separate custom CSS fields for public and internal pages.
 
 ### 1. Public Pages CSS
 
@@ -39,9 +38,9 @@ Paste this into **Custom CSS for Internal Pages**:
 
 ### 3. Optional Public Pages JavaScript
 
-The JavaScript file only changes the browser tab title. It does not add visible page elements or change the page styling.
+The script sets the browser tab title to **91.3 Ayclt FM | La Marque TX #1 Hit Music Station**. It does not change the visible page content or player behavior.
 
-Paste this into **Custom JS for Public Pages** to load the hosted file:
+Paste this into **Custom JS for Public Pages**:
 
 ```javascript
 const script = document.createElement("script");
@@ -50,38 +49,36 @@ script.defer = true;
 document.head.appendChild(script);
 ```
 
-If you do not want the custom browser-tab title, skip this step.
+Skip this step if you do not want custom browser-tab branding.
 
-### 4. Save and refresh
+### 4. Save and verify
 
 1. Save the Custom Branding settings.
-2. Open the relevant AzuraCast page.
-3. Hard-refresh the browser with `Ctrl + F5`.
-4. Check public pages and internal pages separately.
-
-CSS imports belong in the CSS fields. Do not put `@import url(...)` in a JavaScript field.
+2. Open the Main, HD2, HD3, and HD4 public pages.
+3. Check the internal administration interface separately.
+4. Hard-refresh with **Ctrl + F5** (or clear the page cache) after saving.
 
 ## Direct stylesheet URLs
 
-- Shared stylesheet: [main.css](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css)
-- Public stylesheet: [public.css](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.css)
-- Admin stylesheet: [admin.css](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/admin.css)
-- Public JavaScript: [public.js](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.js)
+- [Shared stylesheet](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css)
+- [Public stylesheet](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.css)
+- [Internal/admin stylesheet](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/admin.css)
+- [Public JavaScript](https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/public.js)
 
-## Compatibility notes
+## Compatibility and safety notes
 
-- This project is an **AzuraCast** theme. It does not import the Jellyfin Netflix theme.
-- AzuraCast provides separate custom CSS fields for public pages and internal pages.
-- Newer AzuraCast versions use the `[data-bs-theme]` selector prefix. Older custom CSS may use `[data-theme]`; use the prefix appropriate to your installed version.
-- The public-page stylesheet should be checked against the actual station page and its HTML structure.
-- The admin stylesheet is experimental. If it does not visibly apply, inspect the page's HTML and browser developer tools before assuming the stylesheet URL or CSS is working.
-- Browser caching can delay visible changes; hard-refresh after saving.
+- This is a CSS/JavaScript customization layer; it does not replace AzuraCast components or alter station, streaming, scheduling, or playlist settings.
+- The theme uses common Bootstrap and page-level selectors, but AzuraCast markup can change between releases. A selector may need adjustment for the exact installed version.
+- Public listener pages and internal pages use separate AzuraCast branding fields. Apply each stylesheet only in its matching field.
+- The admin stylesheet is a visual customization, not a guarantee that every admin screen or component has been covered.
+- Verify the result in your own AzuraCast installation after applying it. This repository update alone does not deploy the theme to the server.
+- Browser caching may delay changes; hard-refresh after saving.
 
 ## Design goals
 
-- Give 91.3 Ayclt FM a consistent broadcast identity.
-- Use red accents with dark charcoal surfaces and readable white text.
-- Keep public listener pages and internal dashboard styling separate.
+- Consistent 91.3 Ayclt FM identity across public listener pages and internal pages.
+- Red accents with dark charcoal surfaces and readable white text.
+- Responsive spacing and accessible keyboard focus indicators.
 - Preserve AzuraCast's existing player and administrative functionality.
 
 ## Official AzuraCast documentation
