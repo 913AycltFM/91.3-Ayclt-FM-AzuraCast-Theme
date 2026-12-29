@@ -157,3 +157,115 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
     max-width:100%;
   }
 }
+
+
+/* AzuraCast radio-player component — clean on-air presentation.
+   Uses the actual public player component class names; no player logic is changed. */
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:clamp(12px,2vw,20px);
+  background:#111820;
+  border:1px solid rgba(190,202,216,.18);
+  border-radius:8px;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-details {
+  align-items:center;
+  gap:16px;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art {
+  flex:0 0 clamp(76px,12vw,124px);
+  width:clamp(76px,12vw,124px);
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art img {
+  display:block;
+  width:100%;
+  aspect-ratio:1/1;
+  height:auto;
+  object-fit:cover;
+  border-radius:7px;
+  box-shadow:0 4px 16px rgba(0,0,0,.35);
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-main {
+  min-width:0;
+  flex:1 1 auto;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-title {
+  color:#fff!important;
+  font-size:clamp(1.05rem,2vw,1.45rem);
+  font-weight:750;
+  line-height:1.25;
+  overflow-wrap:anywhere;
+  white-space:normal;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-artist {
+  color:#b8c5d3!important;
+  font-size:clamp(.9rem,1.5vw,1.08rem);
+  margin-top:4px;
+  overflow-wrap:anywhere;
+  white-space:normal;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-live .badge {
+  background:#e32636!important;
+  color:#fff!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget hr {
+  border-color:rgba(190,202,216,.18);
+  opacity:1;
+  margin:.15rem 0!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-controls {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-play-button {
+  min-width:48px;
+  min-height:44px;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-select-stream {
+  flex:1 1 150px;
+  min-width:0;
+  max-width:none;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-volume {
+  flex:1 1 130px;
+  min-width:110px;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-volume-slider {
+  max-width:none!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display {
+  gap:8px;
+  margin-top:10px;
+  font-size:.75rem;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display-progress {
+  min-width:35px;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress {
+  height:5px;
+  background:#303b48;
+}
+@media(max-width:575px) {
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+    padding:12px;
+    gap:10px;
+  }
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-details {
+    align-items:flex-start;
+    gap:12px;
+  }
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art {
+    flex-basis:76px;
+    width:76px;
+  }
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-controls {
+    gap:8px;
+  }
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-volume {
+    flex-basis:100%;
+  }
+}
