@@ -52,3 +52,68 @@ img {max-width:100%;}
 [data-bs-theme] .table thead th,[data-bs-theme] .table th {background:#22252b;}
 [data-bs-theme] .text-primary {color:#ff6674!important;}
 @media(max-width:768px){.sidebar{max-width:100%;}.table-responsive{-webkit-overflow-scrolling:touch;}}
+
+
+/* LibreTime-inspired interface refresh — 91.3 Ayclt FM
+   Flat broadcast-console surfaces, compact controls, clear hierarchy.
+   CSS-only: AzuraCast navigation and functionality remain unchanged. */
+:root {
+ --ayclt-radius:6px;
+ --ayclt-surface:#171a20;
+ --ayclt-surface-raised:#20252d;
+ --ayclt-surface-hover:#29313b;
+ --ayclt-border:rgba(190,202,216,.16);
+}
+[data-bs-theme] body {background-color:#101318!important;color:#e8edf3!important;}
+[data-bs-theme] header.navbar {
+ background:#151a21!important;
+ border-bottom:1px solid rgba(227,38,54,.7)!important;
+ box-shadow:0 2px 12px rgba(0,0,0,.22);
+}
+[data-bs-theme] .sidebar,[data-bs-theme] aside {
+ background:#151a21!important;
+ border-right:1px solid var(--ayclt-border)!important;
+}
+[data-bs-theme] .card,[data-bs-theme] .modal-content,
+[data-bs-theme] .dropdown-menu,[data-bs-theme] .list-group-item,
+[data-bs-theme] .accordion-item {
+ background:#171c23!important;color:#e8edf3!important;
+ border:1px solid var(--ayclt-border)!important;
+ border-radius:6px!important;box-shadow:0 2px 8px rgba(0,0,0,.12);
+}
+[data-bs-theme] .card-header,[data-bs-theme] .card-footer,
+[data-bs-theme] .modal-header,[data-bs-theme] .modal-footer {
+ background:#202731!important;border-color:var(--ayclt-border)!important;
+}
+[data-bs-theme] .card-title,[data-bs-theme] h1,[data-bs-theme] h2,
+[data-bs-theme] h3,[data-bs-theme] h4 {letter-spacing:.01em;color:#f3f6fa;}
+[data-bs-theme] .nav-link {border-radius:4px!important;transition:background .15s ease,color .15s ease;}
+[data-bs-theme] .nav-link:hover,[data-bs-theme] .dropdown-item:hover {
+ background:#27313c!important;color:#fff!important;
+}
+[data-bs-theme] .nav-link.active,[data-bs-theme] .sidebar .active>.nav-link {
+ background:rgba(227,38,54,.16)!important;color:#fff!important;
+ border-left:3px solid #e32636!important;
+}
+[data-bs-theme] .table thead th,[data-bs-theme] .table th {
+ background:#202731!important;color:#cbd5e1!important;
+ font-size:.78rem;text-transform:uppercase;letter-spacing:.045em;
+}
+[data-bs-theme] .table td {vertical-align:middle;}
+[data-bs-theme] .btn {border-radius:5px!important;font-weight:600;}
+[data-bs-theme] .form-control,[data-bs-theme] .form-select,
+[data-bs-theme] input,[data-bs-theme] select,[data-bs-theme] textarea {
+ border-radius:5px!important;background:#11161d!important;
+}
+[data-bs-theme] .badge {border-radius:4px!important;font-weight:600;letter-spacing:.02em;}
+[data-bs-theme] .alert {border-radius:5px!important;}
+[data-bs-theme] .progress {height:7px;border-radius:3px;}
+[data-bs-theme] .progress-bar {border-radius:3px;}
+[data-bs-theme] .breadcrumb {font-size:.85rem;}
+[data-bs-theme] .text-muted,[data-bs-theme] .form-text {color:#9aa7b6!important;}
+@media(max-width:768px){
+ [data-bs-theme] .sidebar,[data-bs-theme] aside {border-right:0!important;border-bottom:1px solid var(--ayclt-border)!important;}
+ [data-bs-theme] .card {margin-bottom:12px;}
+ [data-bs-theme] .card-header {padding:.7rem .85rem;}
+ [data-bs-theme] .table {font-size:.86rem;}
+}
