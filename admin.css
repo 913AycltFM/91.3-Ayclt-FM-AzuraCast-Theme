@@ -519,3 +519,54 @@ img {max-width:100%;}
     overflow-wrap:anywhere;
   }
 }
+
+
+/* Stations index: keep action controls horizontal and scroll only this table. */
+@media(max-width:767.98px) {
+  [data-bs-theme] #stations .datatable-main {
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+  }
+  [data-bs-theme] #stations .datatable-main > table {
+    width:max-content!important;
+    min-width:620px!important;
+    table-layout:auto!important;
+  }
+  [data-bs-theme] #stations .datatable-main > table th,
+  [data-bs-theme] #stations .datatable-main > table td {
+    white-space:nowrap!important;
+    vertical-align:middle!important;
+    overflow-wrap:normal!important;
+    word-break:normal!important;
+  }
+  [data-bs-theme] #stations .datatable-main > table th:first-child,
+  [data-bs-theme] #stations .datatable-main > table td:first-child {
+    min-width:175px!important;
+    white-space:normal!important;
+  }
+  [data-bs-theme] #stations .datatable-main > table th:last-child,
+  [data-bs-theme] #stations .datatable-main > table td:last-child {
+    min-width:320px!important;
+    width:320px!important;
+  }
+  [data-bs-theme] #stations .datatable-main > table td:last-child .btn-group {
+    display:inline-flex!important;
+    flex-wrap:nowrap!important;
+    white-space:nowrap!important;
+    vertical-align:middle;
+  }
+  [data-bs-theme] #stations .datatable-main > table td:last-child .btn {
+    flex:0 0 auto!important;
+    width:auto!important;
+    min-width:max-content!important;
+    white-space:nowrap!important;
+    writing-mode:horizontal-tb!important;
+    word-break:keep-all!important;
+    overflow-wrap:normal!important;
+  }
+}
