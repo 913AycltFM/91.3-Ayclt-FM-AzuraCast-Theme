@@ -269,3 +269,62 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
     flex-basis:100%;
   }
 }
+
+
+/* LibreTime public master-panel translation for AzuraCast's player.
+   Visual mapping follows LibreTime's master-panel hierarchy: artwork,
+   current-track information, progress and listen controls. */
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+  background:#242424!important;
+  border:1px solid #080808!important;
+  border-top-color:#444!important;
+  border-radius:3px!important;
+  box-shadow:0 2px 5px rgba(0,0,0,.35)!important;
+  color:#dfdfdf!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art img {
+  border:1px solid #111;
+  border-radius:2px;
+  box-shadow:0 1px 3px rgba(0,0,0,.55);
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-title {
+  color:#fff!important;
+  font-weight:700;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-artist {
+  color:#c4c4c4!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress {
+  background:#141414!important;
+  border:1px solid #080808;
+  border-radius:2px;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress-bar {
+  background:#ff5d1a!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .btn-primary,
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-play-button {
+  background:#555!important;
+  border:1px solid #111!important;
+  border-radius:2px!important;
+  color:#fff!important;
+  box-shadow:inset 0 1px rgba(255,255,255,.16);
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .btn-primary:hover,
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-play-button:hover {
+  background:#3b3b3b!important;
+  border-color:#080808!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .form-select,
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget select {
+  background:#171717!important;
+  border:1px solid #555!important;
+  border-radius:2px!important;
+  color:#eee!important;
+}
+@media(max-width:575px) {
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+    gap:9px;
+    padding:10px;
+  }
+}
