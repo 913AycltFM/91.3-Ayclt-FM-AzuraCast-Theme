@@ -653,3 +653,66 @@ img {max-width:100%;}
     overflow-wrap:normal!important;
   }
 }
+
+
+/* Compact dashboard station overview: reduce the mobile table footprint. */
+@media(max-width:767.98px) {
+  [data-bs-theme] #dashboard_stations .datatable-main > table {
+    min-width:590px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(1),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(1) {
+    width:52px!important;
+    min-width:52px!important;
+    padding-left:7px!important;
+    padding-right:7px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(2),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(2) {
+    width:135px!important;
+    min-width:135px!important;
+    padding-left:8px!important;
+    padding-right:8px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(3),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(3) {
+    width:76px!important;
+    min-width:76px!important;
+    padding-left:7px!important;
+    padding-right:7px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(4),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) {
+    width:235px!important;
+    min-width:235px!important;
+    padding-left:8px!important;
+    padding-right:8px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(5),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(5) {
+    width:92px!important;
+    min-width:92px!important;
+    padding-left:7px!important;
+    padding-right:7px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .album-art,
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) img {
+    flex-basis:48px!important;
+    width:48px!important;
+    min-width:48px!important;
+    max-width:48px!important;
+    height:48px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .flex-fill {
+    min-width:150px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(5) .btn {
+    min-width:76px!important;
+    padding:.3rem .45rem!important;
+    font-size:.78rem!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(2) .h5 {
+    font-size:1rem!important;
+    line-height:1.25!important;
+  }
+}
