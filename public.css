@@ -54,3 +54,46 @@ img {max-width:100%;}
 audio{width:100%;} input[type=range]{accent-color:#e32636;}
 .progress-bar{background-color:#e32636!important;}
 @media(max-width:576px){.navbar-brand{max-width:75%;}.now-playing,.now-playing-card{padding:12px;}}
+
+
+/* LibreTime-inspired listener interface — 91.3 Ayclt FM
+   Preserve the AzuraCast-configured public background image. */
+:root {
+ --ayclt-radius:6px;
+ --ayclt-surface:#171c23;
+ --ayclt-surface-raised:#202731;
+ --ayclt-border:rgba(190,202,216,.16);
+}
+[data-bs-theme] body,[data-bs-theme] body.page-minimal {
+ background-color:#101318!important;color:#e8edf3!important;
+}
+[data-bs-theme] header.navbar {
+ background:#151a21!important;border-bottom:1px solid rgba(227,38,54,.7)!important;
+}
+[data-bs-theme] body.page-minimal .public-page .card,
+[data-bs-theme] .card,[data-bs-theme] .modal-content {
+ background:#171c23!important;color:#e8edf3!important;
+ border:1px solid var(--ayclt-border)!important;border-radius:6px!important;
+ box-shadow:0 3px 12px rgba(0,0,0,.16);
+}
+[data-bs-theme] .card-header,[data-bs-theme] .card-footer {
+ background:#202731!important;border-color:var(--ayclt-border)!important;
+}
+[data-bs-theme] .card-title,[data-bs-theme] h1,[data-bs-theme] h2,
+[data-bs-theme] h3,[data-bs-theme] h4 {color:#f3f6fa;letter-spacing:.01em;}
+[data-bs-theme] .btn {border-radius:5px!important;font-weight:600;}
+[data-bs-theme] .form-control,[data-bs-theme] .form-select,
+[data-bs-theme] input,[data-bs-theme] select {border-radius:5px!important;}
+[data-bs-theme] .table {--bs-table-bg:transparent;--bs-table-color:#e8edf3;--bs-table-border-color:var(--ayclt-border);}
+[data-bs-theme] .table thead th {background:#202731!important;color:#cbd5e1!important;text-transform:uppercase;font-size:.78rem;letter-spacing:.04em;}
+[data-bs-theme] .progress {height:7px;border-radius:3px;}
+[data-bs-theme] .progress-bar {border-radius:3px;}
+[data-bs-theme] .text-muted,[data-bs-theme] .form-text {color:#9aa7b6!important;}
+.now-playing,.now-playing-card,.station-profile,.schedule-item,.song-list,.playlist {
+ background:#171c23!important;border:1px solid var(--ayclt-border)!important;border-radius:6px!important;
+}
+@media(max-width:576px){
+ [data-bs-theme] body.page-minimal .public-page .card {margin-bottom:12px;}
+ [data-bs-theme] .card-header,[data-bs-theme] .card-body {padding:.8rem;}
+ .now-playing,.now-playing-card {padding:12px;}
+}
