@@ -734,3 +734,20 @@ img {max-width:100%;}
     min-width:140px!important;
   }
 }
+
+
+/* Station profile Now Playing / Playing Next artwork sizing on mobile. */
+@media(max-width:767.98px) {
+  [data-bs-theme] #profile-nowplaying .card-body .d-table-row img[alt="Album Art"] {
+    width:64px!important;
+    max-width:64px!important;
+    height:64px!important;
+    object-fit:cover!important;
+  }
+  [data-bs-theme] #profile-nowplaying .card-body .col-md-6:nth-child(2) .d-table-row img[alt="Album Art"] {
+    width:56px!important;
+    max-width:56px!important;
+    height:56px!important;
+    object-fit:cover!important;
+  }
+}
