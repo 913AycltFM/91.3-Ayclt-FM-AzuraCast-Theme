@@ -117,3 +117,88 @@ img {max-width:100%;}
  [data-bs-theme] .card-header {padding:.7rem .85rem;}
  [data-bs-theme] .table {font-size:.86rem;}
 }
+
+
+/* LibreTime workflow cues — compact broadcast-console treatment.
+   Styling only; no AzuraCast controls or behavior are replaced. */
+[data-bs-theme] body:not(.page-minimal) {
+  font-kerning:normal;
+}
+[data-bs-theme] header.navbar {
+  min-height:56px;
+  padding-top:.35rem;
+  padding-bottom:.35rem;
+}
+[data-bs-theme] header.navbar .navbar-brand {
+  font-weight:700;
+  letter-spacing:.015em;
+}
+[data-bs-theme] main,[data-bs-theme] .content-wrapper,[data-bs-theme] .main-content {
+  min-width:0;
+}
+[data-bs-theme] .card {
+  overflow:hidden;
+}
+[data-bs-theme] .card-header {
+  min-height:42px;
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+[data-bs-theme] .card-header h1,[data-bs-theme] .card-header h2,
+[data-bs-theme] .card-header h3,[data-bs-theme] .card-header h4 {
+  margin:0;
+}
+[data-bs-theme] .table-responsive {
+  border:1px solid var(--ayclt-border);
+  border-radius:5px;
+}
+[data-bs-theme] .table thead th {
+  white-space:nowrap;
+  border-bottom:1px solid rgba(227,38,54,.45)!important;
+}
+[data-bs-theme] .table tbody tr:hover {
+  background:rgba(255,255,255,.035);
+}
+[data-bs-theme] .form-label,[data-bs-theme] label {
+  color:#d8e0e9;
+  font-weight:600;
+}
+[data-bs-theme] .form-text,[data-bs-theme] .text-muted {
+  line-height:1.45;
+}
+[data-bs-theme] .btn-group>.btn {
+  min-height:34px;
+}
+[data-bs-theme] .nav-tabs {
+  border-bottom:1px solid var(--ayclt-border);
+}
+[data-bs-theme] .nav-tabs .nav-link {
+  border:1px solid transparent;
+  color:#b9c4d0;
+}
+[data-bs-theme] .nav-tabs .nav-link.active {
+  color:#fff!important;
+  background:#202731!important;
+  border-color:var(--ayclt-border) var(--ayclt-border) #202731!important;
+  border-top:2px solid #e32636!important;
+}
+[data-bs-theme] .alert {
+  border-left:3px solid #e32636;
+}
+[data-bs-theme] .pagination .page-link {
+  background:#171c23;
+  border-color:var(--ayclt-border);
+  color:#e8edf3;
+}
+[data-bs-theme] .pagination .active>.page-link {
+  background:#e32636!important;
+  border-color:#e32636!important;
+}
+@media(max-width:768px) {
+  [data-bs-theme] header.navbar {min-height:50px;}
+  [data-bs-theme] .card-header {flex-wrap:wrap;}
+  [data-bs-theme] .table-responsive {max-width:100%;overflow-x:auto;}
+  [data-bs-theme] .btn-group {flex-wrap:wrap;}
+  [data-bs-theme] .form-label,[data-bs-theme] label {font-size:.9rem;}
+}
