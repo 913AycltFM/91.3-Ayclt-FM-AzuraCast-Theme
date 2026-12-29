@@ -570,3 +570,86 @@ img {max-width:100%;}
     overflow-wrap:normal!important;
   }
 }
+
+
+/* Dashboard station overview (AzuraCast Dashboard.vue / #dashboard_stations).
+   Keep the desktop-style data columns readable on phones; scroll this table
+   horizontally rather than compressing Now Playing and Manage into narrow strips. */
+@media(max-width:767.98px) {
+  [data-bs-theme] #dashboard_stations .datatable-main {
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table {
+    width:max-content!important;
+    min-width:760px!important;
+    table-layout:auto!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th,
+  [data-bs-theme] #dashboard_stations .datatable-main > table td {
+    white-space:normal!important;
+    word-break:normal!important;
+    overflow-wrap:normal!important;
+    vertical-align:middle!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(1),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(1) {
+    width:76px!important;
+    min-width:76px!important;
+    white-space:nowrap!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(2),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(2) {
+    width:190px!important;
+    min-width:190px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(3),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(3) {
+    width:105px!important;
+    min-width:105px!important;
+    white-space:nowrap!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(4),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) {
+    width:300px!important;
+    min-width:300px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table th:nth-child(5),
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(5) {
+    width:120px!important;
+    min-width:120px!important;
+    white-space:nowrap!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .d-flex {
+    min-width:0!important;
+    align-items:center!important;
+    gap:12px!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .album-art,
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) img {
+    flex:0 0 64px!important;
+    width:64px!important;
+    min-width:64px!important;
+    max-width:64px!important;
+    height:64px!important;
+    object-fit:cover!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(4) .flex-fill {
+    min-width:190px!important;
+    overflow-wrap:break-word!important;
+  }
+  [data-bs-theme] #dashboard_stations .datatable-main > table td:nth-child(5) .btn {
+    display:inline-flex!important;
+    width:auto!important;
+    min-width:94px!important;
+    white-space:nowrap!important;
+    writing-mode:horizontal-tb!important;
+    word-break:keep-all!important;
+    overflow-wrap:normal!important;
+  }
+}
