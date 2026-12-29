@@ -7,8 +7,8 @@
  --ayclt-muted:#a8abb3; --ayclt-border:rgba(255,255,255,.11);
  --ayclt-radius:12px;
 }
-[data-bs-theme] body {background:#101114!important;color:#f7f7f8!important;}
-[data-bs-theme] body.page-minimal {background:#101114!important;color:#f7f7f8!important;}
+[data-bs-theme] body {background-color:#101114!important;color:#f7f7f8!important;}
+[data-bs-theme] body.page-minimal {background-color:#101114!important;color:#f7f7f8!important;}
 [data-bs-theme] body.page-minimal .public-page .card,
 [data-bs-theme] .card,[data-bs-theme] .modal-content,[data-bs-theme] .dropdown-menu,
 [data-bs-theme] .list-group-item,[data-bs-theme] .accordion-item {
