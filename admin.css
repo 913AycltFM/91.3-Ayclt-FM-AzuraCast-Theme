@@ -1,43 +1,54 @@
-/* 91.3 Ayclt FM — AzuraCast internal/admin pages */
-@import url("https://raw.githubusercontent.com/913AycltFM/91.3-Ayclt-FM-AzuraCast-Theme/main/main.css");
+/* 91.3 Ayclt FM — shared AzuraCast theme | La Marque, Texas */
+:root {
+ color-scheme: dark; --ayclt-red:#e32636; --ayclt-red-hover:#c91f30;
+ --ayclt-red-soft:rgba(227,38,54,.14); --ayclt-black:#101114;
+ --ayclt-surface:#191b20; --ayclt-surface-raised:#22252b;
+ --ayclt-surface-hover:#292d34; --ayclt-white:#f7f7f8;
+ --ayclt-muted:#a8abb3; --ayclt-border:rgba(255,255,255,.11);
+ --ayclt-radius:12px;
+}
+[data-bs-theme] body {background:#101114!important;color:#f7f7f8!important;}
+[data-bs-theme] body.page-minimal {background:#101114!important;color:#f7f7f8!important;}
+[data-bs-theme] body.page-minimal .public-page .card,
+[data-bs-theme] .card,[data-bs-theme] .modal-content,[data-bs-theme] .dropdown-menu,
+[data-bs-theme] .list-group-item,[data-bs-theme] .accordion-item {
+ background:#191b20!important;color:#f7f7f8!important;border-color:rgba(255,255,255,.11)!important;
+}
+[data-bs-theme] .card-header,[data-bs-theme] .card-footer,
+[data-bs-theme] .modal-header,[data-bs-theme] .modal-footer {background:#22252b!important;border-color:rgba(255,255,255,.11)!important;}
+[data-bs-theme] a {color:#ff6674;}
+[data-bs-theme] a:hover {color:#fff;}
+[data-bs-theme] .btn-primary,[data-bs-theme] .btn-danger,
+[data-bs-theme] .bg-primary,[data-bs-theme] .bg-primary-dark {
+ background:#e32636!important;border-color:#e32636!important;color:#fff!important;
+}
+[data-bs-theme] .btn-primary:hover,[data-bs-theme] .btn-danger:hover {
+ background:#c91f30!important;border-color:#c91f30!important;
+}
+[data-bs-theme] .btn-outline-primary {color:#ff6674!important;border-color:#e32636!important;}
+[data-bs-theme] .progress,[data-bs-theme] .progress-stacked {background:#22252b;}
+[data-bs-theme] .progress-bar {background:#e32636!important;}
+[data-bs-theme] .text-muted,[data-bs-theme] .form-text {color:#a8abb3!important;}
+[data-bs-theme] input,[data-bs-theme] select,[data-bs-theme] textarea,
+[data-bs-theme] .form-control,[data-bs-theme] .form-select {
+ background:#15171b!important;color:#f7f7f8!important;border-color:rgba(255,255,255,.15)!important;
+}
+[data-bs-theme] input:focus,[data-bs-theme] select:focus,[data-bs-theme] textarea:focus,
+[data-bs-theme] .form-control:focus,[data-bs-theme] .form-select:focus {
+ border-color:#e32636!important;box-shadow:0 0 0 .2rem rgba(227,38,54,.14)!important;
+}
+[data-bs-theme] header.navbar {background-image:none!important;background:#191b20!important;border-bottom:2px solid #e32636!important;}
+[data-bs-theme] .table {--bs-table-bg:transparent;--bs-table-color:#f7f7f8;--bs-table-border-color:rgba(255,255,255,.11);--bs-table-striped-bg:rgba(255,255,255,.025);}
+[data-bs-theme] .nav-link.active {background:rgba(227,38,54,.14)!important;color:#fff!important;}
+:focus-visible {outline:2px solid #ff6674;outline-offset:2px;}
+img {max-width:100%;}
+@media(max-width:768px){.container,.container-fluid{padding-left:12px;padding-right:12px;}.card{border-radius:10px;}.table-responsive{-webkit-overflow-scrolling:touch;}}
 
-/* Documented AzuraCast internal-page selectors */
-[data-bs-theme] header.navbar {
-  background-image: none !important;
-  background-color: #191b20 !important;
-  border-bottom: 2px solid #e32636 !important;
+/* 91.3 Ayclt FM — internal management pages */
+[data-bs-theme] .nav-link.active,[data-bs-theme] .sidebar .active>.nav-link {
+ color:#fff!important;background:rgba(227,38,54,.14)!important;border-left:3px solid #e32636;
 }
-[data-bs-theme] .bg-primary-dark,
-[data-bs-theme] .bg-primary {
-  background-color: #e32636 !important;
-}
-[data-bs-theme] .card,
-[data-bs-theme] .modal-content,
-[data-bs-theme] .list-group-item {
-  border-color: rgba(255,255,255,.11) !important;
-}
-[data-bs-theme] .table thead th,
-[data-bs-theme] .table th {
-  background: #22252b;
-}
-[data-bs-theme] .nav-link.active,
-[data-bs-theme] .sidebar .active > .nav-link {
-  color: #fff !important;
-  background: rgba(227,38,54,.14) !important;
-  border-left: 3px solid #e32636;
-}
-[data-bs-theme] .dropdown-item:hover,
-[data-bs-theme] .dropdown-item:focus {
-  color: #fff;
-  background: #292d34;
-}
-[data-bs-theme] .text-primary { color: #ff6674 !important; }
-[data-bs-theme] a:focus-visible,
-[data-bs-theme] button:focus-visible {
-  outline: 2px solid #ff6674;
-  outline-offset: 2px;
-}
-@media (max-width: 768px) {
-  .sidebar { max-width: 100%; }
-  .table-responsive { -webkit-overflow-scrolling: touch; }
-}
+[data-bs-theme] .dropdown-item:hover,[data-bs-theme] .dropdown-item:focus {color:#fff;background:#292d34;}
+[data-bs-theme] .table thead th,[data-bs-theme] .table th {background:#22252b;}
+[data-bs-theme] .text-primary {color:#ff6674!important;}
+@media(max-width:768px){.sidebar{max-width:100%;}.table-responsive{-webkit-overflow-scrolling:touch;}}
