@@ -751,3 +751,142 @@ img {max-width:100%;}
     object-fit:cover!important;
   }
 }
+
+
+/* ============================================================
+   LIBRETIME VISUAL TRANSLATION — ADMIN
+   Reference: official LibreTime legacy/public/css/styles.css
+   Palette, borders, orange active states, compact broadcast-console
+   spacing and sidebar treatment. AzuraCast components stay native.
+   ============================================================ */
+:root {
+  --ayclt-lt-bg:#111;
+  --ayclt-lt-panel:#242424;
+  --ayclt-lt-panel-raised:#3a3a3a;
+  --ayclt-lt-panel-top:#3d3d3d;
+  --ayclt-lt-nav:#353535;
+  --ayclt-lt-orange:#ff5d1a;
+  --ayclt-lt-cyan:#1adeff;
+  --ayclt-lt-text:#dfdfdf;
+  --ayclt-lt-muted:#969696;
+}
+[data-bs-theme] body:not(.page-minimal) {
+  background:var(--ayclt-lt-bg)!important;
+  color:#efefef!important;
+  font-family:Arial,Helvetica,sans-serif!important;
+}
+[data-bs-theme] header.navbar {
+  background:#242424!important;
+  background-image:none!important;
+  border-bottom:1px solid #000!important;
+  box-shadow:0 2px 5px rgba(0,0,0,.35)!important;
+}
+[data-bs-theme] .sidebar,
+[data-bs-theme] aside,
+[data-bs-theme] .offcanvas,
+[data-bs-theme] .navdrawer {
+  background:var(--ayclt-lt-nav)!important;
+  border-color:#242424!important;
+  box-shadow:2px 0 5px rgba(0,0,0,.35)!important;
+}
+[data-bs-theme] .sidebar .nav-link,
+[data-bs-theme] aside .nav-link,
+[data-bs-theme] .offcanvas .nav-link {
+  color:#cecece!important;
+  border-radius:0!important;
+  border-left:3px solid transparent!important;
+  padding-top:.65rem!important;
+  padding-bottom:.65rem!important;
+  font-size:.9rem;
+}
+[data-bs-theme] .sidebar .nav-link:hover,
+[data-bs-theme] aside .nav-link:hover,
+[data-bs-theme] .offcanvas .nav-link:hover {
+  background:#3a3a3a!important;color:#fff!important;
+}
+[data-bs-theme] .sidebar .nav-link.active,
+[data-bs-theme] aside .nav-link.active,
+[data-bs-theme] .offcanvas .nav-link.active {
+  background:#444!important;
+  color:#fff!important;
+  border-left-color:var(--ayclt-lt-orange)!important;
+}
+[data-bs-theme] .card,
+[data-bs-theme] .modal-content,
+[data-bs-theme] .list-group-item,
+[data-bs-theme] .accordion-item {
+  background:var(--ayclt-lt-panel)!important;
+  color:var(--ayclt-lt-text)!important;
+  border:1px solid #5b5b5b!important;
+  border-radius:2px!important;
+  box-shadow:0 2px 2px rgba(0,0,0,.1)!important;
+}
+[data-bs-theme] .card-header,
+[data-bs-theme] .card-footer,
+[data-bs-theme] .modal-header,
+[data-bs-theme] .modal-footer {
+  background:var(--ayclt-lt-panel-top)!important;
+  border-color:#242424!important;
+}
+[data-bs-theme] h1,[data-bs-theme] h2,[data-bs-theme] h3,
+[data-bs-theme] h4,[data-bs-theme] h5,[data-bs-theme] h6 {
+  color:#efefef!important;
+  font-weight:400;
+}
+[data-bs-theme] a {color:var(--ayclt-lt-orange);}
+[data-bs-theme] a:hover {color:#fff;}
+[data-bs-theme] .btn-primary,
+[data-bs-theme] .btn-danger,
+[data-bs-theme] .bg-primary,
+[data-bs-theme] .bg-primary-dark {
+  background:var(--ayclt-lt-orange)!important;
+  border-color:var(--ayclt-lt-orange)!important;
+  color:#111!important;
+}
+[data-bs-theme] .btn-outline-primary {
+  color:var(--ayclt-lt-orange)!important;
+  border-color:var(--ayclt-lt-orange)!important;
+}
+[data-bs-theme] .progress {background:#141414!important;border:1px solid #242424;border-radius:0!important;}
+[data-bs-theme] .progress-bar {background:var(--ayclt-lt-orange)!important;border-radius:0!important;}
+[data-bs-theme] .table {
+  --bs-table-bg:transparent;
+  --bs-table-color:#dfdfdf;
+  --bs-table-border-color:#444;
+  --bs-table-striped-bg:rgba(255,255,255,.035);
+  --bs-table-hover-bg:rgba(255,93,26,.08);
+}
+[data-bs-theme] .table thead th,
+[data-bs-theme] .table th {
+  background:#353535!important;
+  color:#dfdfdf!important;
+  border-bottom:1px solid #ff5d1a!important;
+  text-transform:none!important;
+  letter-spacing:0!important;
+}
+[data-bs-theme] .form-control,
+[data-bs-theme] .form-select,
+[data-bs-theme] input,
+[data-bs-theme] select,
+[data-bs-theme] textarea {
+  background:#ddd!important;color:#222!important;
+  border:1px solid #5b5b5b!important;border-radius:2px!important;
+}
+[data-bs-theme] .form-control:focus,
+[data-bs-theme] .form-select:focus,
+[data-bs-theme] input:focus,
+[data-bs-theme] select:focus,
+[data-bs-theme] textarea:focus {
+  border-color:var(--ayclt-lt-orange)!important;
+  box-shadow:0 0 0 .15rem rgba(255,93,26,.2)!important;
+}
+[data-bs-theme] .badge {border-radius:2px!important;}
+[data-bs-theme] .dropdown-menu {background:#353535!important;border:1px solid #5b5b5b!important;border-radius:2px!important;}
+[data-bs-theme] .dropdown-item {color:#dfdfdf!important;}
+[data-bs-theme] .dropdown-item:hover {background:#444!important;color:#fff!important;}
+@media(max-width:767.98px) {
+  [data-bs-theme] .card-header {min-height:40px;padding:.55rem .7rem!important;}
+  [data-bs-theme] .card-body {padding:.75rem!important;}
+  [data-bs-theme] .sidebar .nav-link,
+  [data-bs-theme] aside .nav-link {font-size:.88rem;}
+}
