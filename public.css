@@ -607,3 +607,24 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
     z-index: 2000 !important;
   }
 }
+
+
+/* Center the stream links and relay selector in the viewport on desktop and mobile. */
+[data-bs-theme] body.page-minimal .public-page .radio-control-select-stream .dropdown-menu.show {
+  position:fixed!important;
+  top:50%!important;
+  left:50%!important;
+  right:auto!important;
+  bottom:auto!important;
+  transform:translate(-50%,-50%)!important;
+  width:max-content!important;
+  min-width:min(320px,88vw)!important;
+  max-width:min(90vw,420px)!important;
+  max-height:min(70vh,520px)!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior:contain;
+  touch-action:pan-y;
+  z-index:2050!important;
+}
