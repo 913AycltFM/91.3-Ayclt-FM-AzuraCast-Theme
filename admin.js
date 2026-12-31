@@ -1,34 +1,33 @@
-/* 91.3 Ayclt FM — Internal Pages browser-tab branding
- * Safe enhancement only: does not alter AzuraCast controls, navigation,
- * station data, scheduling, playback, or API requests.
+/* 91.3 Ayclt FM — LibreTime-style admin structural hooks.
+ * Adds stable styling hooks only; AzuraCast Vue components and actions remain native.
  */
 (() => {
   "use strict";
-
-  const prefix = "91.3 Ayclt FM Admin";
+  const applyAdminHooks = () => {
+    document.documentElement.classList.add("ayclt-libre-admin");
+    if (document.body) document.body.classList.add("ayclt-libre-admin");
+    const targets = [
+      ["#dashboard", "ayclt-libre-dashboard"],
+      ["#dashboard_stations", "ayclt-libre-station-overview"],
+      ["#profile-nowplaying", "ayclt-libre-master-panel"],
+      ["#sidebar", "ayclt-libre-navigation"]
+    ];
+    for (const [selector, className] of targets) {
+      document.querySelectorAll(selector).forEach((node) => node.classList.add(className));
+    }
+  };
   const applyBranding = () => {
+    const prefix = "91.3 Ayclt FM Admin";
     const current = (document.title || "AzuraCast").trim();
     const clean = current.replace(/^91\.3 Ayclt FM Admin\s*[|—-]\s*/i, "");
-    const next = clean.toLowerCase().includes("91.3 ayclt fm")
-      ? clean
-      : `${prefix} | ${clean}`;
-
+    const next = clean.toLowerCase().includes("91.3 ayclt fm") ? clean : prefix + " | " + clean;
     if (document.title !== next) document.title = next;
-    document.documentElement.dataset.aycltAdminTheme = "true";
+    applyAdminHooks();
   };
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", applyBranding, { once: true });
-  } else {
+  const start = () => {
     applyBranding();
-  }
-
-  const titleNode = document.querySelector("title");
-  if (titleNode && "MutationObserver" in window) {
-    new MutationObserver(applyBranding).observe(titleNode, {
-      childList: true,
-      characterData: true,
-      subtree: true
-    });
-  }
+    new MutationObserver(applyBranding).observe(document.documentElement, { childList: true, subtree: true });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
+  else start();
 })();
