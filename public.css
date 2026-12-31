@@ -628,3 +628,24 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
   touch-action:pan-y;
   z-index:2050!important;
 }
+
+
+/* Final viewport-centering adjustment for the public stream/relay list.
+   Keep the menu compact enough to sit clear of the fixed bottom navigation. */
+[data-bs-theme] body.page-minimal .public-page .radio-control-select-stream .dropdown-menu.show {
+  position:fixed!important;
+  inset-block-start:50%!important;
+  inset-block-end:auto!important;
+  inset-inline-start:50%!important;
+  inset-inline-end:auto!important;
+  transform:translate(-50%,-50%)!important;
+  width:max-content!important;
+  min-width:min(320px,88vw)!important;
+  max-width:min(90vw,420px)!important;
+  max-height:55vh!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  -webkit-overflow-scrolling:touch!important;
+  overscroll-behavior:contain!important;
+  z-index:2050!important;
+}
