@@ -965,3 +965,13 @@ img {max-width:100%;}
   color:#ff5d1a!important;
   -webkit-text-fill-color:#ff5d1a!important;
 }
+
+
+/* AzuraCast DashboardLayout.vue: displayName is the direct .me-2
+   child of the top-level .dropdown, not a navbar-nav item. */
+[data-bs-theme] header.navbar > .dropdown.ms-3 > .me-2,
+[data-bs-theme] header.navbar > .dropdown.ms-3 > .me-2 * {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  opacity:1!important;
+}
