@@ -403,3 +403,157 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
     height:21px;
   }
 }
+
+
+/* ============================================================
+   LIBRETIME MASTER-PANEL TRANSLATION — PUBLIC LISTENER PLAYER
+   Source reference: LibreTime legacy/public/css/styles.css
+   Matches its charcoal master panel, framed artwork, compact
+   metadata, orange progress track and gray control surfaces.
+   Keeps AzuraCast's player DOM and playback logic intact.
+   ============================================================ */
+[data-bs-theme] body.page-minimal .public-page .card {
+  background:#242424!important;
+  color:#dfdfdf!important;
+  border:1px solid #5b5b5b!important;
+  border-radius:2px!important;
+  box-shadow:0 2px 5px rgba(0,0,0,.35)!important;
+}
+[data-bs-theme] body.page-minimal .public-page .card-header,
+[data-bs-theme] body.page-minimal .public-page .card-footer {
+  background:#3d3d3d!important;
+  border-color:#242424!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+  background:#3a3a3a!important;
+  border:1px solid #242424!important;
+  border-bottom-color:#727272!important;
+  border-radius:2px!important;
+  box-shadow:none!important;
+  padding:14px!important;
+  gap:10px!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-details {
+  display:flex!important;
+  align-items:center!important;
+  gap:14px!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art {
+  flex:0 0 75px!important;
+  width:75px!important;
+  min-width:75px!important;
+  height:75px!important;
+  padding:2px!important;
+  background:#303030!important;
+  border:1px solid #242424!important;
+  border-bottom-color:#727272!important;
+  border-radius:2px!important;
+  overflow:hidden!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art img {
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  aspect-ratio:1/1!important;
+  object-fit:cover!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-main {
+  min-width:0!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-title {
+  color:#fff!important;
+  font-family:Arial,Helvetica,sans-serif!important;
+  font-size:15px!important;
+  font-weight:700!important;
+  line-height:1.25!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-artist {
+  color:#c4c4c4!important;
+  font-size:13px!important;
+  font-weight:400!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display {
+  display:grid!important;
+  grid-template-columns:auto minmax(48px,1fr) auto!important;
+  align-items:center!important;
+  gap:7px!important;
+  color:#c4c4c4!important;
+  font-size:12px!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress,
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress-bar {
+  height:6px!important;
+  border-radius:0!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress {
+  background:#141414!important;
+  border:1px solid #242424!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .time-display .progress-bar {
+  background:#ff5d1a!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget hr {
+  border-color:#727272!important;
+  opacity:.65!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-controls {
+  display:grid!important;
+  grid-template-columns:auto minmax(0,1fr)!important;
+  align-items:center!important;
+  gap:10px!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-play-button {
+  color:#fff!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-select-stream .btn,
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-popup .btn {
+  background:#6e6e6e!important;
+  color:#fff!important;
+  border:1px solid #a1a1a1!important;
+  border-radius:2px!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-control-volume {
+  grid-column:1/-1!important;
+  min-width:0!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget input[type=range] {
+  accent-color:#ff5d1a!important;
+}
+[data-bs-theme] body.page-minimal .public-page .buttons {
+  display:flex!important;
+  flex-wrap:wrap!important;
+  justify-content:space-around!important;
+  gap:8px!important;
+  background:#242424!important;
+  border-top:1px solid #5b5b5b!important;
+}
+[data-bs-theme] body.page-minimal .public-page .buttons .btn {
+  color:#dfdfdf!important;
+  text-transform:uppercase!important;
+  font-weight:700!important;
+  font-size:12px!important;
+}
+[data-bs-theme] body.page-minimal .public-page .buttons .btn:hover {
+  color:#ff5d1a!important;
+}
+@media(max-width:575.98px) {
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+    padding:10px!important;
+  }
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget .now-playing-art {
+    flex-basis:64px!important;
+    width:64px!important;
+    min-width:64px!important;
+    height:64px!important;
+  }
+  [data-bs-theme] body.page-minimal .public-page .radio-player-widget .radio-controls {
+    grid-template-columns:auto minmax(0,1fr)!important;
+  }
+  [data-bs-theme] body.page-minimal .public-page .buttons .btn {
+    flex:1 1 28%!important;
+    min-width:0!important;
+    padding:.4rem!important;
+  }
+}
