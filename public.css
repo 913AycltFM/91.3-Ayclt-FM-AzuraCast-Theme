@@ -557,3 +557,26 @@ audio{width:100%;} input[type=range]{accent-color:#e32636;}
     padding:.4rem!important;
   }
 }
+
+
+/* Keep the public stream selector menu from being clipped on mobile.
+   The card previously used overflow:hidden, which cropped the open menu. */
+[data-bs-theme] body.page-minimal .public-page > .card {
+  overflow:visible!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-player-widget {
+  position:relative!important;
+  overflow:visible!important;
+  z-index:2!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-control-select-stream,
+[data-bs-theme] body.page-minimal .public-page .radio-control-select-stream .dropdown {
+  position:relative!important;
+  z-index:1060!important;
+}
+[data-bs-theme] body.page-minimal .public-page .radio-control-select-stream .dropdown-menu {
+  z-index:1065!important;
+  max-height:min(55vh,360px)!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain;
+}
