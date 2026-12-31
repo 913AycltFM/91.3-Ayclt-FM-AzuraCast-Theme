@@ -934,3 +934,34 @@ img {max-width:100%;}
     margin-bottom:10px!important;
   }
 }
+
+
+/* Force the AzuraCast top-right account/user menu label to white.
+   Target link, button, dropdown and nested label variants without changing
+   the navbar background or dashboard artwork. */
+[data-bs-theme] header.navbar .navbar-nav > .nav-item > a,
+[data-bs-theme] header.navbar .navbar-nav > .nav-item > button,
+[data-bs-theme] header.navbar .navbar-nav > .nav-item > .nav-link,
+[data-bs-theme] header.navbar .navbar-nav .dropdown-toggle,
+[data-bs-theme] header.navbar .navbar-nav .dropdown-toggle .d-inline,
+[data-bs-theme] header.navbar .navbar-nav .dropdown-toggle .d-inline *,
+[data-bs-theme] header.navbar .navbar-nav .dropdown-toggle span,
+[data-bs-theme] header.navbar .navbar-nav .dropdown-toggle strong,
+[data-bs-theme] header.navbar .navbar-nav .dropdown-toggle small,
+[data-bs-theme] header.navbar .navbar-nav [aria-haspopup="true"],
+[data-bs-theme] header.navbar .navbar-nav [aria-haspopup="true"] *,
+[data-bs-theme] header.navbar .user-menu,
+[data-bs-theme] header.navbar .user-menu *,
+[data-bs-theme] header.navbar [class*="user-menu"],
+[data-bs-theme] header.navbar [class*="user-menu"] *,
+[data-bs-theme] header.navbar [class*="account-menu"],
+[data-bs-theme] header.navbar [class*="account-menu"] * {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+[data-bs-theme] header.navbar .dropdown-toggle:hover,
+[data-bs-theme] header.navbar .navbar-nav > .nav-item > a:hover,
+[data-bs-theme] header.navbar .navbar-nav > .nav-item > button:hover {
+  color:#ff5d1a!important;
+  -webkit-text-fill-color:#ff5d1a!important;
+}
